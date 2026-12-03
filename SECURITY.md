@@ -17,7 +17,7 @@
 | 4.2.x   | :x:                |
 | 4.1.x   | :x:                |
 | 4.0.x   | :x:                |
-| 3.5.x   | :x:                |
+| 3.5.x   | :x:                |dddde
 | <= 3.0  | :x:                |
 
 ## Reporting a Vulnerability
