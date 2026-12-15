@@ -4,9 +4,8 @@ for RavenDB Software (the “EULA”)
 THIS EULA IS A BINDING LEGAL AGREEMENT. PLEASE CAREFULLY
 READ THE FOLLOWING END USER LICENSE AGREEMENT BEFORE
 INSTALLING THIS SOFTWARE. BY INSTALLING, COPYING, OR
-OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND BY
-THE TERMS OF THIS EULA.
-
+OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND BYzc
+cxcxxccx
 The RavenDB software, and any files that are delivered to you by RavenDB Ltd 
 (via on-line transmission or otherwise) to "patch," update, or
 otherwise modify the Software, as well as any printed materials and any online
